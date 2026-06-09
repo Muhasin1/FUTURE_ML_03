@@ -1,0 +1,13 @@
+Job Title: Senior Software Engineer
+Company: Cloud Solutions Ltd.
+Role Description:
+We are seeking a Senior Software Engineer to lead the development of our core backend systems.
+Requirements:
+- 5+ years of experience in software development
+- Strong proficiency in Java, Python, or Go
+- Experience with cloud platforms like AWS or Azure
+- Familiarity with containerization technologies like Docker and Kubernetes
+- Experience designing scalable microservices
+- Strong understanding of database design (SQL and NoSQL)
+- Excellent leadership and mentoring skills
+- Agile/Scrum experience

@@ -1,0 +1,14 @@
+Job Title: Data Scientist
+Company: Tech Innovations Inc.
+Role Description:
+We are looking for a Data Scientist to analyze large amounts of raw information to find patterns that will help improve our company.
+Requirements:
+- Proven experience as a Data Scientist or Data Analyst
+- Experience in data mining
+- Understanding of machine-learning and operations research
+- Knowledge of R, SQL and Python
+- Experience using business intelligence tools (e.g. Tableau)
+- Strong math skills (e.g. statistics, algebra)
+- Problem-solving aptitude
+- Excellent communication and presentation skills
+- BSc/BA in Computer Science, Engineering or relevant field
